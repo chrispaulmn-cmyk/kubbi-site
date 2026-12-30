@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to organize Apple Notes on iPhone (even hundreds)</title>
+<meta name="description" content="Move several Apple Notes at once, use tags and Smart Folders, and work through a pile of hundreds of notes without opening every one.">
+<link rel="canonical" href="https://kubbiapp.com/organize-apple-notes/">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;600;700&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#1c1b19;font:17px/1.6 "Familjen Grotesk",system-ui,sans-serif;color-scheme:light;overflow-x:clip}
+.band{padding:clamp(32px,5vw,68px) max(5vw,16px)}
+.in{max-width:1080px;margin:auto}
+.y{background:#f5d15c}.p{background:#f3f1ec}.k{background:#1c1b19;color:#f3f1ec}
+.y.hero{padding-top:22px}
+.logo{display:block;width:140px;height:auto}
+.top{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center;margin-top:28px}
+h1,h2,h3{line-height:1.08;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:18px}
+h3{font-size:21px;letter-spacing:-.015em;line-height:1.25;margin:28px 0 6px}
+p{margin:0 0 14px;max-width:66ch}.lead{font-size:20px;line-height:1.5;margin-top:18px}
+ol,ul{margin:0 0 14px;padding-left:1.3em;max-width:64ch}li{margin-bottom:7px}
+a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:3px solid #685b30;outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:22px}nav a{font-weight:600;padding:10px 0}
+svg{width:100%;height:auto;display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(28px,5vw,72px)}
+.two>div>h3:first-child{margin-top:0}
+.note{border-top:2px solid #1c1b19;padding-top:12px;margin-top:18px}
+.bars{display:grid;grid-template-columns:auto 1fr;gap:12px 16px;align-items:center;margin:24px 0 10px}
+.bars b{white-space:nowrap}.bars span{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.bars i{height:30px;background:#f5d15c;border-radius:4px;flex:none}
+.small{font-size:15px}
+.btn{display:inline-block;background:#f5d15c;color:#1c1b19;font-weight:700;text-decoration:none;padding:13px 20px;border-radius:10px;margin:6px 0 10px}
+@media(max-width:720px){.top,.two{grid-template-columns:minmax(0,1fr)}.top{margin-top:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="band y hero"><div class="in">
+<img class="logo" src="kubbi-logo.png" alt="kubbi" width="896" height="283">
+<div class="top"><div>
+<h1>How to organize Apple Notes, and what to do when you have hundreds</h1>
+<p class="lead">Your iPhone already has three good tools for this: folders, tags and Smart Folders. Here's how each one works, where each one stops, and a plan for a pile that got away from you.</p>
+<nav aria-label="On this page"><a href="#folders">Folders</a><a href="#tags">Tags</a><a href="#smart">Smart Folders</a><a href="#siri">Siri</a><a href="#pile">Hundreds of notes</a></nav>
+</div>
+<svg viewBox="0 0 460 380" role="img" aria-label="A leaning pile of mixed notes beside four cubbies labeled Work, House, Money and Trips">
+<ellipse cx="112" cy="352" rx="104" ry="10" fill="#bfa44b"/>
+<g stroke="#1c1b19" stroke-width="2.5" fill="#fff">
+<rect x="30" y="316" width="160" height="32" rx="4"/><rect x="42" y="284" width="156" height="32" rx="4" transform="rotate(-3 120 300)" fill="#f3f1ec"/><rect x="24" y="250" width="164" height="32" rx="4" transform="rotate(2 106 266)"/><rect x="44" y="217" width="150" height="32" rx="4" transform="rotate(-4 119 233)" fill="#f3f1ec"/><rect x="28" y="183" width="158" height="32" rx="4" transform="rotate(3 107 199)"/><rect x="48" y="149" width="152" height="32" rx="4" transform="rotate(-5 124 165)" fill="#f3f1ec"/><rect x="38" y="113" width="156" height="32" rx="4" transform="rotate(6 116 129)"/><rect x="52" y="76" width="150" height="32" rx="4" transform="rotate(-7 127 92)" fill="#f3f1ec"/></g>
+<g font-family="Familjen Grotesk,system-ui,sans-serif" font-size="15" fill="#1c1b19">
+<text x="42" y="337">Unit 204 keys</text><text x="56" y="305" transform="rotate(-3 120 300)">milk, eggs, tape</text><text x="38" y="271" transform="rotate(2 106 266)">New Note</text><text x="58" y="238" transform="rotate(-4 119 233)">roof guy's number</text><text x="42" y="204" transform="rotate(3 107 199)">https://youtu.be…</text><text x="62" y="170" transform="rotate(-5 124 165)">Denver hotel</text><text x="52" y="134" transform="rotate(6 116 129)">New Note</text><text x="66" y="97" transform="rotate(-7 127 92)">idea!! call Sam</text></g>
+<rect x="246" y="98" width="204" height="250" rx="18" fill="#1c1b19"/>
+<g fill="#685b30"><rect x="260" y="112" width="82" height="104" rx="9"/><rect x="354" y="112" width="82" height="104" rx="9"/><rect x="260" y="230" width="82" height="104" rx="9"/><rect x="354" y="230" width="82" height="104" rx="9"/></g>
+<g fill="#fff"><rect x="270" y="168" width="62" height="12" rx="2"/><rect x="270" y="184" width="62" height="12" rx="2"/><rect x="270" y="200" width="62" height="12" rx="2"/><rect x="364" y="200" width="62" height="12" rx="2"/><rect x="270" y="302" width="62" height="12" rx="2"/><rect x="270" y="318" width="62" height="12" rx="2"/><rect x="364" y="318" width="62" height="12" rx="2"/></g>
+<g font-family="Familjen Grotesk,system-ui,sans-serif" font-weight="700" font-size="17" fill="#f5d15c" text-anchor="middle"><text x="301" y="138">Work</text><text x="395" y="138">House</text><text x="301" y="256">Money</text><text x="395" y="256">Trips</text></g>
+</svg></div></div></header>
+<main>
+<section class="band" id="folders"><div class="in"><h2>Folders: move several notes at once</h2>
+<div class="two"><div>
+<p>A folder is the right home for a note that belongs in one place: the lease, the paint colors, the plumber. Start with four or five broad ones. You can always split a folder later, and it's easier than merging ten.</p>
+<h3>Make a folder</h3>
+<ol><li>In Notes, tap the back arrow until you see the Folders list.</li><li>Tap the New Folder button and choose where it goes, if asked.</li><li>Name it and save.</li></ol>
+<p>To put one folder inside another, drag it onto the main folder.</p>
+</div><div>
+<h3>Move a batch of notes</h3>
+<ol><li>Open the folder that holds the notes.</li><li>Tap the More button (the three dots), then Select Notes.</li><li>Tap each note that's going to the same place.</li><li>Tap the Folder button and pick the destination.</li></ol>
+<p>This step is easy to miss. The alternative is moving notes one at a time and giving up around the twentieth, and who could blame you.</p>
+</div></div></div></section>
+<section class="band p" id="tags"><div class="in"><h2>Tags: for notes that belong in two places</h2>
+<div class="two"><div>
+<p>A note about hotel receipts is a trip note and a tax note. A folder makes you choose, and a tag doesn't. Type # and a word anywhere in the note, such as #taxes, then a space. Tags are one word, though hyphens, numbers and underscores are fine: #trip-denver works.</p>
+<p>Your tags collect at the bottom of the Folders list. Tap one to see every note that carries it, or pick two to narrow things down.</p>
+</div><div>
+<h3>Tag a batch of notes</h3>
+<ol><li>Open the folder, tap More, then Select Notes.</li><li>Tap the notes, then tap Tags.</li><li>Choose the tags and tap the checkmark.</li></ol>
+<p class="note">One catch: a locked note can't have a tag, and a tagged note can't be locked.</p>
+</div></div></div></section>
+<section class="band" id="smart"><div class="in"><h2>Smart Folders: a saved search that stays current</h2>
+<div class="two"><div>
+<p>A Smart Folder shows every note that matches a rule, wherever the note lives. Nothing moves. It's a window rather than a drawer, and new notes that match show up on their own.</p>
+<h3>Make a Smart Folder</h3>
+<ol><li>In the Folders list, tap the New Folder button and type a name.</li><li>Tap Make Into Smart Folder.</li><li>Choose your filters, such as tags, date created or date edited.</li><li>Tap the checkmark, then tap it again to finish.</li></ol>
+</div><div>
+<h3>Two worth making today</h3>
+<ul><li><b>Recent:</b> notes edited lately. These are the ones you use, so they're the ones worth finding quickly.</li><li><b>Taxes:</b> anything tagged #taxes. In April it's already done.</li></ul>
+<p class="note">Be careful with Convert to Smart Folder on a folder you already have. It moves those notes back to the main Notes folder, tags them with the folder's name, and can't be undone.</p>
+</div></div></div></section>
+<section class="band p" id="siri"><div class="in"><h2>Siri can now do some of the filing</h2>
+<div class="two"><p>With iOS 27.3, reviewers report that Siri can create and update notes, folders and tags when you ask. That's handy for one note you're already thinking about. It needs an iPhone 15 Pro, iPhone 15 Pro Max, or an iPhone 16 or newer.</p>
+<p>We haven't found any word from Apple that it will sort a whole library, and more involved requests count against a daily limit. Try it on a handful of notes, and check the result before you trust it with more.</p></div></div></section>
+<section class="band y" id="pile"><div class="in"><h2>When you have hundreds of notes</h2>
+<div class="two"><div>
+<p>Every tool above works once you know where a note goes. With hundreds of notes, that's the hard part: plenty are called "New Note," some are a bare link, and the only way to find out is to open them.</p>
+<p>The arithmetic is unkind. Suppose you need five seconds to open a note, read enough of it and decide:</p>
+</div><div>
+<div class="bars" style="color:#1c1b19"><b>100 notes</b><span><i style="width:3%;background:#1c1b19"></i>8 minutes</span><b>500 notes</b><span><i style="width:11%;background:#1c1b19"></i>42 minutes</span><b>1,200 notes</b><span><i style="width:26%;background:#1c1b19"></i>1 hour 40 minutes</span><b>3,000 notes</b><span><i style="width:55%;background:#1c1b19"></i>4 hours 10 minutes</span></div>
+<p class="small">That's five seconds a note with no breaks, and before you move anything.</p>
+</div></div>
+<h3>A plan that doesn't take a weekend</h3>
+<div class="two"><ol>
+<li><b>Leave the old pile alone for now.</b> Make four or five folders and file only what you've touched in the last month or so.</li>
+<li><b>Go after one kind of note at a time.</b> Search a word you know is in there, such as "invoice" or "recipe," and file what turns up.</li>
+</ol><ol start="3">
+<li><b>Delete without guilt.</b> Old grocery lists have served their purpose. If you slip, look in Recently Deleted, open the note and tap Recover.</li>
+<li><b>File new notes as you write them.</b> The pile stops growing, which is most of the win.</li>
+</ol></div>
+<p>If you stop there, you're in good shape. Search will find most of what's left, and an old note that nobody needs doesn't have to be filed.</p>
+</div></section>
+<section class="band k" id="kubbi"><div class="in"><h2>If you'd still like the whole pile sorted</h2>
+<div class="two"><div>
+<p>We're building an iPhone app called Kubbi for that one job. It reads a copy of your notes, suggests a folder for each, and shows you every suggestion. Nothing moves in Apple Notes until you approve it.</p>
+<p>Sorting happens on your phone. There's an optional setting that sends a note's title and opening lines to a cloud AI for a better guess, and it's off unless you turn it on.</p>
+</div><div>
+<p>It isn't in the App Store yet. If you have a few hundred notes and some patience, we'd like to hear from you, and we'll write back when there's a version to try.</p>
+<a class="btn" href="mailto:cpaulmn@outlook.com?subject=Kubbi%20tester">Ask to be a tester</a>
+<p class="small">Or write to cpaulmn@outlook.com, for that or any question about Kubbi. Telling us roughly how many notes you have helps.</p>
+</div></div></div></section>
+</main>
+<footer class="band p small"><div class="in">
+<p>Steps checked December 30, 2026 against Apple's own pages: <a href="https://support.apple.com/en-us/118442">Use Notes on your iPhone</a> and <a href="https://support.apple.com/en-nz/102288">Use tags and Smart Folders</a>. Button names can differ on older versions of iOS. Siri details come from <a href="https://9to5mac.com/2026/12/15/apple-notes-adds-a-powerful-new-advantage-in-ios-27-3/">9to5Mac</a> and <a href="https://www.tomsguide.com/phones/iphones/apple-notes-might-be-the-biggest-winner-of-ios-27-3-thanks-to-these-new-siri-ai-powers">Tom's Guide</a>.</p>
+<p>Kubbi isn't affiliated with Apple. Apple, iPhone and Siri are trademarks of Apple Inc.</p>
+</div></footer></body></html>
